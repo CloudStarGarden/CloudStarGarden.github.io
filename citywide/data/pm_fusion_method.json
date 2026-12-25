@@ -1,0 +1,81 @@
+{
+  "version": "Section_B_2_2_v7_unified",
+  "model": {
+    "pm25": {
+      "model_class": "PMUnifiedV7",
+      "training_rows": 3329,
+      "calibration_type": "All16_AffinePositive",
+      "calibration_note": "All-16 EPD linear affine (114 pairs, 22 dates); eliminates +4.7/+5.9 ug/m3 general bias from 3-roadside Mong Kok outlier.",
+      "affine": {
+        "effective_calibration_slope": 0.5633933942806044,
+        "effective_calibration_intercept": 4.296199158725909,
+        "reference_fit_raw_min": 6.7,
+        "reference_fit_raw_max": 197.6333333333333,
+        "pairs": 114
+      }
+    },
+    "pm10": {
+      "model_class": "PMUnifiedV7",
+      "training_rows": 3329,
+      "calibration_type": "All16_AffinePositive",
+      "calibration_note": "All-16 EPD linear affine (114 pairs, 22 dates); eliminates +4.7/+5.9 ug/m3 general bias from 3-roadside Mong Kok outlier.",
+      "affine": {
+        "effective_calibration_slope": 0.5712907180376581,
+        "effective_calibration_intercept": 10.351649126467413,
+        "reference_fit_raw_min": 6.7,
+        "reference_fit_raw_max": 253.66666666666666,
+        "pairs": 114
+      }
+    },
+    "no2": {
+      "model_class": "NO2UnifiedV7",
+      "training_rows": 3424,
+      "calibration_type": "Roadside3_AffinePositive",
+      "calibration_note": "Kerbside street-level positive affine (24 roadside pairs; raw mobile mean 93.4 vs EPD 92.6 ug/m3). Rooftop general stations (mean 47.1) reflect vertical/microenvironment offset.",
+      "affine": {
+        "effective_calibration_slope": 0.6732472172122367,
+        "effective_calibration_intercept": 29.685410924260307,
+        "reference_fit_raw_min": 16.865984082302692,
+        "reference_fit_raw_max": 144.08525461558744,
+        "pairs": 24
+      }
+    },
+    "o3": {
+      "model_class": "O3UnifiedV7",
+      "training_rows": 3424,
+      "calibration_type": "Stratified_GeneralAmbient_Affine",
+      "calibration_note": "General-station ambient linear affine (92 pairs, 13 stations, 22 dates) correcting the -36.9 ug/m3 territory-wide bias of roadside-only 0.3014 scaling; dense roadside canyons undergo additional NO titration (~30-37 ug/m3 lower, roadside ratio 0.3014).",
+      "affine": {
+        "effective_calibration_slope": 0.7807535722365023,
+        "effective_calibration_intercept": -9.540353158962855,
+        "reference_fit_raw_min": 32.51221583326883,
+        "reference_fit_raw_max": 253.2618248755659,
+        "pairs": 92
+      }
+    },
+    "co": {
+      "model_class": "GeneralEPD_12km_IDW",
+      "training_rows": 754,
+      "calibration_type": "GeneralEPD_12km_IDW_Background",
+      "calibration_note": "General-station EPD 12 km IDW CO reference field (zero roadside stations used; de-drifted mobile CO retained separately for relative plume screening).",
+      "affine": {
+        "effective_calibration_slope": 1.0,
+        "effective_calibration_intercept": 0.0,
+        "reference_fit_raw_min": 130.0,
+        "reference_fit_raw_max": 1220.0,
+        "pairs": 69
+      }
+    }
+  },
+  "scope": "Two-stage calibrated road-link models cover PM2.5, PM10, NO2 and O3 using general-station EPD backgrounds only (zero roadside station inputs in spatial features), all-16 EPD affine calibration for PM, general-station ambient affine calibration for O3 (correcting the 36.9 ug/m3 underestimation of roadside-only scaling), and kerbside affine calibration for NO2. CO uses a zero-parameter general-station 12 km IDW reference field, with de-drifted mobile CO retained separately for relative plume screening; single-stage RF baseline and traffic-extension layers remain available for comparison.",
+  "comparisonConditions": "Other-road holdouts across survey dates using the two-stage power-law general-EPD base and explicit same-hour mobile observations. Unsupported roads revert to the power-law station background.",
+  "co_plume_screening": {
+    "clean_records": 14137,
+    "spearman_raw_co_co2": 0.3928990489746461,
+    "spearman_raw_co_no2": 0.28894701332094164,
+    "spearman_excess_co_co2": 0.33825264700637625,
+    "spearman_excess_co_no2": 0.20568504049278827,
+    "open_road_excess_median_ugm3": 2107.315781642669,
+    "tunnel_excess_median_ugm3": 4801.2371460747045
+  }
+}

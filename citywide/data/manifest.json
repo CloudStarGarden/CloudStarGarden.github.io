@@ -1,0 +1,659 @@
+{
+  "version": "citywide-b2-2-v7-unified",
+  "fingerprint": "951a483d15e72a38cb7cea0215691c0ecc5d49af93d3d25abbff8808d6b72d3b",
+  "surfaceLinks": 36336,
+  "undergroundLinks": 198,
+  "minDetectorTrainingAADT": 1838.3031974361918,
+  "hours": [
+    {
+      "key": "20260119_16",
+      "date": "2026-01-19",
+      "hour": "16"
+    },
+    {
+      "key": "20260119_17",
+      "date": "2026-01-19",
+      "hour": "17"
+    },
+    {
+      "key": "20260119_18",
+      "date": "2026-01-19",
+      "hour": "18"
+    },
+    {
+      "key": "20260119_19",
+      "date": "2026-01-19",
+      "hour": "19"
+    },
+    {
+      "key": "20260121_11",
+      "date": "2026-01-21",
+      "hour": "11"
+    },
+    {
+      "key": "20260121_12",
+      "date": "2026-01-21",
+      "hour": "12"
+    },
+    {
+      "key": "20260121_13",
+      "date": "2026-01-21",
+      "hour": "13"
+    },
+    {
+      "key": "20260121_14",
+      "date": "2026-01-21",
+      "hour": "14"
+    },
+    {
+      "key": "20260121_15",
+      "date": "2026-01-21",
+      "hour": "15"
+    },
+    {
+      "key": "20260121_16",
+      "date": "2026-01-21",
+      "hour": "16"
+    },
+    {
+      "key": "20260123_08",
+      "date": "2026-01-23",
+      "hour": "08"
+    },
+    {
+      "key": "20260123_09",
+      "date": "2026-01-23",
+      "hour": "09"
+    },
+    {
+      "key": "20260123_10",
+      "date": "2026-01-23",
+      "hour": "10"
+    },
+    {
+      "key": "20260123_11",
+      "date": "2026-01-23",
+      "hour": "11"
+    },
+    {
+      "key": "20260127_14",
+      "date": "2026-01-27",
+      "hour": "14"
+    },
+    {
+      "key": "20260127_15",
+      "date": "2026-01-27",
+      "hour": "15"
+    },
+    {
+      "key": "20260127_16",
+      "date": "2026-01-27",
+      "hour": "16"
+    },
+    {
+      "key": "20260127_17",
+      "date": "2026-01-27",
+      "hour": "17"
+    },
+    {
+      "key": "20260127_18",
+      "date": "2026-01-27",
+      "hour": "18"
+    },
+    {
+      "key": "20260129_14",
+      "date": "2026-01-29",
+      "hour": "14"
+    },
+    {
+      "key": "20260129_15",
+      "date": "2026-01-29",
+      "hour": "15"
+    },
+    {
+      "key": "20260129_16",
+      "date": "2026-01-29",
+      "hour": "16"
+    },
+    {
+      "key": "20260129_17",
+      "date": "2026-01-29",
+      "hour": "17"
+    },
+    {
+      "key": "20260129_18",
+      "date": "2026-01-29",
+      "hour": "18"
+    },
+    {
+      "key": "20260204_15",
+      "date": "2026-02-04",
+      "hour": "15"
+    },
+    {
+      "key": "20260204_16",
+      "date": "2026-02-04",
+      "hour": "16"
+    },
+    {
+      "key": "20260204_17",
+      "date": "2026-02-04",
+      "hour": "17"
+    },
+    {
+      "key": "20260204_18",
+      "date": "2026-02-04",
+      "hour": "18"
+    },
+    {
+      "key": "20260316_15",
+      "date": "2026-03-16",
+      "hour": "15"
+    },
+    {
+      "key": "20260316_16",
+      "date": "2026-03-16",
+      "hour": "16"
+    },
+    {
+      "key": "20260316_17",
+      "date": "2026-03-16",
+      "hour": "17"
+    },
+    {
+      "key": "20260316_18",
+      "date": "2026-03-16",
+      "hour": "18"
+    },
+    {
+      "key": "20260316_19",
+      "date": "2026-03-16",
+      "hour": "19"
+    },
+    {
+      "key": "20260317_11",
+      "date": "2026-03-17",
+      "hour": "11"
+    },
+    {
+      "key": "20260317_12",
+      "date": "2026-03-17",
+      "hour": "12"
+    },
+    {
+      "key": "20260317_13",
+      "date": "2026-03-17",
+      "hour": "13"
+    },
+    {
+      "key": "20260317_14",
+      "date": "2026-03-17",
+      "hour": "14"
+    },
+    {
+      "key": "20260317_15",
+      "date": "2026-03-17",
+      "hour": "15"
+    },
+    {
+      "key": "20260325_11",
+      "date": "2026-03-25",
+      "hour": "11"
+    },
+    {
+      "key": "20260325_12",
+      "date": "2026-03-25",
+      "hour": "12"
+    },
+    {
+      "key": "20260325_13",
+      "date": "2026-03-25",
+      "hour": "13"
+    },
+    {
+      "key": "20260325_14",
+      "date": "2026-03-25",
+      "hour": "14"
+    },
+    {
+      "key": "20260325_15",
+      "date": "2026-03-25",
+      "hour": "15"
+    },
+    {
+      "key": "20260327_08",
+      "date": "2026-03-27",
+      "hour": "08"
+    },
+    {
+      "key": "20260327_09",
+      "date": "2026-03-27",
+      "hour": "09"
+    },
+    {
+      "key": "20260327_10",
+      "date": "2026-03-27",
+      "hour": "10"
+    },
+    {
+      "key": "20260327_11",
+      "date": "2026-03-27",
+      "hour": "11"
+    },
+    {
+      "key": "20260331_15",
+      "date": "2026-03-31",
+      "hour": "15"
+    },
+    {
+      "key": "20260331_16",
+      "date": "2026-03-31",
+      "hour": "16"
+    },
+    {
+      "key": "20260331_17",
+      "date": "2026-03-31",
+      "hour": "17"
+    },
+    {
+      "key": "20260331_18",
+      "date": "2026-03-31",
+      "hour": "18"
+    },
+    {
+      "key": "20260401_11",
+      "date": "2026-04-01",
+      "hour": "11"
+    },
+    {
+      "key": "20260401_12",
+      "date": "2026-04-01",
+      "hour": "12"
+    },
+    {
+      "key": "20260401_13",
+      "date": "2026-04-01",
+      "hour": "13"
+    },
+    {
+      "key": "20260401_14",
+      "date": "2026-04-01",
+      "hour": "14"
+    },
+    {
+      "key": "20260408_08",
+      "date": "2026-04-08",
+      "hour": "08"
+    },
+    {
+      "key": "20260408_09",
+      "date": "2026-04-08",
+      "hour": "09"
+    },
+    {
+      "key": "20260408_10",
+      "date": "2026-04-08",
+      "hour": "10"
+    },
+    {
+      "key": "20260408_11",
+      "date": "2026-04-08",
+      "hour": "11"
+    },
+    {
+      "key": "20260411_15",
+      "date": "2026-04-11",
+      "hour": "15"
+    },
+    {
+      "key": "20260411_16",
+      "date": "2026-04-11",
+      "hour": "16"
+    },
+    {
+      "key": "20260411_17",
+      "date": "2026-04-11",
+      "hour": "17"
+    },
+    {
+      "key": "20260411_18",
+      "date": "2026-04-11",
+      "hour": "18"
+    },
+    {
+      "key": "20260412_08",
+      "date": "2026-04-12",
+      "hour": "08"
+    },
+    {
+      "key": "20260412_09",
+      "date": "2026-04-12",
+      "hour": "09"
+    },
+    {
+      "key": "20260412_10",
+      "date": "2026-04-12",
+      "hour": "10"
+    },
+    {
+      "key": "20260412_11",
+      "date": "2026-04-12",
+      "hour": "11"
+    },
+    {
+      "key": "20260415_08",
+      "date": "2026-04-15",
+      "hour": "08"
+    },
+    {
+      "key": "20260415_09",
+      "date": "2026-04-15",
+      "hour": "09"
+    },
+    {
+      "key": "20260415_10",
+      "date": "2026-04-15",
+      "hour": "10"
+    },
+    {
+      "key": "20260415_11",
+      "date": "2026-04-15",
+      "hour": "11"
+    },
+    {
+      "key": "20260416_11",
+      "date": "2026-04-16",
+      "hour": "11"
+    },
+    {
+      "key": "20260416_12",
+      "date": "2026-04-16",
+      "hour": "12"
+    },
+    {
+      "key": "20260416_13",
+      "date": "2026-04-16",
+      "hour": "13"
+    },
+    {
+      "key": "20260416_14",
+      "date": "2026-04-16",
+      "hour": "14"
+    },
+    {
+      "key": "20260418_11",
+      "date": "2026-04-18",
+      "hour": "11"
+    },
+    {
+      "key": "20260418_12",
+      "date": "2026-04-18",
+      "hour": "12"
+    },
+    {
+      "key": "20260418_13",
+      "date": "2026-04-18",
+      "hour": "13"
+    },
+    {
+      "key": "20260418_14",
+      "date": "2026-04-18",
+      "hour": "14"
+    },
+    {
+      "key": "20260418_15",
+      "date": "2026-04-18",
+      "hour": "15"
+    },
+    {
+      "key": "20260419_08",
+      "date": "2026-04-19",
+      "hour": "08"
+    },
+    {
+      "key": "20260419_09",
+      "date": "2026-04-19",
+      "hour": "09"
+    },
+    {
+      "key": "20260419_10",
+      "date": "2026-04-19",
+      "hour": "10"
+    },
+    {
+      "key": "20260420_14",
+      "date": "2026-04-20",
+      "hour": "14"
+    },
+    {
+      "key": "20260420_15",
+      "date": "2026-04-20",
+      "hour": "15"
+    },
+    {
+      "key": "20260420_16",
+      "date": "2026-04-20",
+      "hour": "16"
+    },
+    {
+      "key": "20260420_17",
+      "date": "2026-04-20",
+      "hour": "17"
+    },
+    {
+      "key": "20260420_18",
+      "date": "2026-04-20",
+      "hour": "18"
+    },
+    {
+      "key": "20260422_14",
+      "date": "2026-04-22",
+      "hour": "14"
+    },
+    {
+      "key": "20260422_15",
+      "date": "2026-04-22",
+      "hour": "15"
+    },
+    {
+      "key": "20260422_16",
+      "date": "2026-04-22",
+      "hour": "16"
+    },
+    {
+      "key": "20260422_17",
+      "date": "2026-04-22",
+      "hour": "17"
+    },
+    {
+      "key": "20260422_18",
+      "date": "2026-04-22",
+      "hour": "18"
+    },
+    {
+      "key": "20260430_08",
+      "date": "2026-04-30",
+      "hour": "08"
+    },
+    {
+      "key": "20260430_09",
+      "date": "2026-04-30",
+      "hour": "09"
+    },
+    {
+      "key": "20260430_10",
+      "date": "2026-04-30",
+      "hour": "10"
+    },
+    {
+      "key": "20260430_11",
+      "date": "2026-04-30",
+      "hour": "11"
+    }
+  ],
+  "defaultHour": "20260127_15",
+  "metrics": {
+    "pm25": {
+      "range": [
+        0,
+        75
+      ],
+      "differenceRange": 2
+    },
+    "pm10": {
+      "range": [
+        0,
+        95
+      ],
+      "differenceRange": 2
+    },
+    "no2": {
+      "range": [
+        0,
+        180
+      ],
+      "differenceRange": 18
+    },
+    "o3": {
+      "range": [
+        0,
+        135
+      ],
+      "differenceRange": 3
+    },
+    "co": {
+      "range": [
+        0,
+        1000
+      ],
+      "differenceRange": 16
+    },
+    "traffic": {
+      "range": [
+        0,
+        45
+      ],
+      "differenceRange": 1
+    },
+    "section": {
+      "range": [
+        0,
+        65
+      ],
+      "differenceRange": 1
+    }
+  },
+  "validationNote": "v7 unified update upgrades PM2.5, PM10, NO2 and O3 using general-station EPD backgrounds (zero roadside leakage) with All-16 affine (PM), ambient general affine (O3), and kerbside affine (NO2) calibration. For CO, where HK ambient variation (SD 0.20 ppm) lies below mobile sensor drift, v7 provides a general-station 12 km IDW reference field (roadside EPD RMSE 184 ug/m3 vs v6 265 ug/m3), while de-drifted mobile CO is kept for relative plume screening.",
+  "sources": [
+    "Transport Department official road network",
+    "ATC2024 releasedFeb2026",
+    "2026strategic/major-road detector snapshots",
+    "OpenStreetMap Jan1,2026 viaGeofabrik",
+    "EPD,HKO,building/land-use/POI,NUS street imagery"
+  ],
+  "pollutionUnit": "ug/m3",
+  "flowUnit": "single-direction-equivalent vehicles/minute",
+  "timeZone": "Asia/Hong_Kong",
+  "sourceData": "Real project mobile data and identified public sources; no platform SYNTHETIC data used.",
+  "buildStatus": "complete",
+  "pmSpatialValidation": {
+    "pm25": {
+      "revised": 0.3730523632788196,
+      "background": 0.1315993430770108
+    },
+    "pm10": {
+      "revised": 0.2646520325673924,
+      "background": 0.1095291479039439
+    },
+    "no2": {
+      "revised": 0.0605856793561286
+    },
+    "o3": {
+      "revised": 0.1294605844359504
+    }
+  },
+  "pmFusion": {
+    "pollutants": [
+      "pm25",
+      "pm10"
+    ],
+    "validation": "Other-road holdouts across survey dates using the v7 power-law general-EPD base and explicit same-hour mobile inputs. Unsupported roads revert to v7 power-law background.",
+    "supportDistanceM": 1500,
+    "referenceAdjustment": "All-16 EPD linear positive affine (114 pairs across 22 dates); roadside 3-station continuity reported separately."
+  },
+  "pmRoadValidation": {
+    "co": {
+      "baseline": 0.07664762620082011,
+      "extended": 0.08172077502197417
+    },
+    "no2": {
+      "baseline": 0.11693950420958299,
+      "extended": 0.12372648108533535,
+      "revised": 0.2180823429446433
+    },
+    "o3": {
+      "baseline": 0.05313756773941636,
+      "extended": 0.052828277274815316,
+      "revised": 0.1460394612160154
+    },
+    "pm10": {
+      "baseline": -0.05140031032699288,
+      "extended": -0.05892862262318421,
+      "fusion": 0.3785324245899548,
+      "background": 0.1273574147615397,
+      "revised": 0.1474560983477872
+    },
+    "pm25": {
+      "baseline": -0.14677377809037528,
+      "extended": -0.12994681263667296,
+      "fusion": 0.4702171848472084,
+      "background": 0.1221314607082498,
+      "revised": 0.1493273281989025
+    }
+  },
+  "v7Validation": {
+    "pm25": {
+      "date_R2": 0.887131802635364,
+      "date_whR2": 0.1493273281989025,
+      "spatial_R2": 0.9202319554369536,
+      "spatial_whR2": 0.3730523632788196,
+      "v6_date_R2": 0.406700040986806,
+      "calibration_type": "All16_AffinePositive"
+    },
+    "pm10": {
+      "date_R2": 0.8741070308271078,
+      "date_whR2": 0.1474560983477872,
+      "spatial_R2": 0.9004050723168303,
+      "spatial_whR2": 0.2646520325673924,
+      "v6_date_R2": 0.4810697315140149,
+      "calibration_type": "All16_AffinePositive"
+    },
+    "no2": {
+      "date_R2": 0.486734759591378,
+      "date_whR2": 0.2180823429446433,
+      "spatial_R2": 0.4265033283179785,
+      "spatial_whR2": 0.0605856793561286,
+      "v6_date_R2": 0.2121991698688965,
+      "calibration_type": "Roadside3_AffinePositive"
+    },
+    "o3": {
+      "date_R2": 0.7934917320977966,
+      "date_whR2": 0.1460394612160154,
+      "spatial_R2": 0.8417446899762716,
+      "spatial_whR2": 0.1294605844359504,
+      "v6_date_R2": 0.6978442929212605,
+      "calibration_type": "Stratified_GeneralAmbient_Affine"
+    },
+    "co": {
+      "mode": "station_background_idw",
+      "rs3_epd_RMSE_ugm3": 184.10083345420514,
+      "rs3_epd_R2": 0.5341521513637064,
+      "all16_epd_RMSE_ugm3": 199.12658381814,
+      "all16_epd_R2": 0.28600060295426555,
+      "full97h_epd_RMSE_ugm3": 193.67077799404007,
+      "full97h_epd_R2": 0.2476740811897432,
+      "calibration_type": "GeneralEPD_12km_IDW_Background"
+    }
+  },
+  "coStatus": "station_background_idw_field"
+}
